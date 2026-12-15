@@ -8,8 +8,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 # Shared with catalog.yml so publishes never race each other.
 concurrency:
@@ -19,9 +17,6 @@ concurrency:
 jobs:
   live:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
 
@@ -39,17 +34,20 @@ jobs:
           git add data
           if ! git diff --cached --quiet; then
             git commit -m "live $(date -u +%FT%TZ)"
+            git pull --rebase -q || true
             git push
           fi
 
-      - uses: actions/configure-pages@v5
+      # Published as a branch (Settings > Pages > Deploy from a branch: gh-pages, root) rather than through
+      # deploy-pages, whose artifact lookup stopped finding the upload on 2026-12-13.
+      - name: Publish to gh-pages
         if: steps.poll.outputs.changed == 'true'
-
-      - uses: actions/upload-pages-artifact@v5
-        if: steps.poll.outputs.changed == 'true'
-        with:
-          path: site
-
-      - id: deploy
-        if: steps.poll.outputs.changed == 'true'
-        uses: actions/deploy-pages@v5
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd site
+          touch .nojekyll
+          git init -q -b gh-pages
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "feed $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
