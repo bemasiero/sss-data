@@ -1,73 +1,11 @@
 {
-  "generatedAt": "2026-12-17T13:27:59.794Z",
+  "generatedAt": "2026-12-17T22:15:04.637Z",
   "window": [
     "2026-12-16",
     "2026-12-17",
     "2026-12-18"
   ],
   "leagues": {
-    "basketball/mens-college-basketball": {
-      "sport": "basketball",
-      "slug": "mens-college-basketball",
-      "name": "NCAA Men's Basketball",
-      "events": [
-        {
-          "id": "401921725",
-          "start": "2026-12-17T00:00:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401921770",
-          "start": "2026-12-17T00:00:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401906857",
-          "start": "2026-12-17T01:00:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401906873",
-          "start": "2026-12-17T02:10:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401920927",
-          "start": "2026-12-18T00:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401920813",
-          "start": "2026-12-18T00:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401909691",
-          "start": "2026-12-18T01:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401921828",
-          "start": "2026-12-18T22:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401916294",
-          "start": "2026-12-18T22:30:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401911353",
-          "start": "2026-12-18T23:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401920419",
-          "start": "2026-12-19T01:00:00.000Z",
-          "state": "pre"
-        }
-      ]
-    },
     "football/nfl": {
       "sport": "football",
       "slug": "nfl",
@@ -76,6 +14,33 @@
         {
           "id": "401873124",
           "start": "2026-12-18T01:15:00.000Z",
+          "state": "pre"
+        }
+      ]
+    },
+    "football/college-football": {
+      "sport": "football",
+      "slug": "college-football",
+      "name": "NCAA - Football",
+      "events": [
+        {
+          "id": "401932016",
+          "start": "2026-12-17T00:30:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401874405",
+          "start": "2026-12-18T16:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401874406",
+          "start": "2026-12-18T19:30:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401874295",
+          "start": "2026-12-19T01:00:00.000Z",
           "state": "pre"
         }
       ]
@@ -227,6 +192,68 @@
         }
       ]
     },
+    "basketball/mens-college-basketball": {
+      "sport": "basketball",
+      "slug": "mens-college-basketball",
+      "name": "NCAA Men's Basketball",
+      "events": [
+        {
+          "id": "401921725",
+          "start": "2026-12-17T00:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401921770",
+          "start": "2026-12-17T00:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401906857",
+          "start": "2026-12-17T01:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401906873",
+          "start": "2026-12-17T02:10:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401920927",
+          "start": "2026-12-18T00:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401920813",
+          "start": "2026-12-18T00:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401909691",
+          "start": "2026-12-18T01:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401921828",
+          "start": "2026-12-18T22:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401916294",
+          "start": "2026-12-18T22:30:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401911353",
+          "start": "2026-12-18T23:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401920419",
+          "start": "2026-12-19T01:00:00.000Z",
+          "state": "pre"
+        }
+      ]
+    },
     "basketball/nba-development": {
       "sport": "basketball",
       "slug": "nba-development",
@@ -254,29 +281,24 @@
         }
       ]
     },
-    "football/college-football": {
-      "sport": "football",
-      "slug": "college-football",
-      "name": "NCAA - Football",
+    "basketball/nbl": {
+      "sport": "basketball",
+      "slug": "nbl",
+      "name": "National Basketball League",
       "events": [
         {
-          "id": "401932016",
-          "start": "2026-12-17T00:30:00.000Z",
+          "id": "401875318",
+          "start": "2026-12-16T10:30:00.000Z",
           "state": "post"
         },
         {
-          "id": "401874405",
-          "start": "2026-12-18T16:00:00.000Z",
-          "state": "pre"
+          "id": "401875317",
+          "start": "2026-12-17T08:30:00.000Z",
+          "state": "post"
         },
         {
-          "id": "401874406",
-          "start": "2026-12-18T19:30:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401874295",
-          "start": "2026-12-19T01:00:00.000Z",
+          "id": "401875330",
+          "start": "2026-12-18T06:30:00.000Z",
           "state": "pre"
         }
       ]
@@ -354,28 +376,6 @@
         {
           "id": "401918837",
           "start": "2026-12-19T01:30:00.000Z",
-          "state": "pre"
-        }
-      ]
-    },
-    "basketball/nbl": {
-      "sport": "basketball",
-      "slug": "nbl",
-      "name": "National Basketball League",
-      "events": [
-        {
-          "id": "401875318",
-          "start": "2026-12-16T10:30:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401875317",
-          "start": "2026-12-17T08:30:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401875330",
-          "start": "2026-12-18T06:30:00.000Z",
           "state": "pre"
         }
       ]
@@ -487,6 +487,40 @@
         }
       ]
     },
+    "soccer/eng.league_cup": {
+      "sport": "soccer",
+      "slug": "eng.league_cup",
+      "name": "English Carabao Cup",
+      "events": [
+        {
+          "id": "401932163",
+          "start": "2026-12-16T19:30:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401932187",
+          "start": "2026-12-16T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401932186",
+          "start": "2026-12-17T20:00:00.000Z",
+          "state": "post"
+        }
+      ]
+    },
+    "soccer/ger.1": {
+      "sport": "soccer",
+      "slug": "ger.1",
+      "name": "German Bundesliga",
+      "events": [
+        {
+          "id": "401884700",
+          "start": "2026-12-18T19:30:00.000Z",
+          "state": "pre"
+        }
+      ]
+    },
     "hockey/mens-college-hockey": {
       "sport": "hockey",
       "slug": "mens-college-hockey",
@@ -504,14 +538,14 @@
         }
       ]
     },
-    "soccer/ger.1": {
+    "soccer/usa.1": {
       "sport": "soccer",
-      "slug": "ger.1",
-      "name": "German Bundesliga",
+      "slug": "usa.1",
+      "name": "MLS",
       "events": [
         {
-          "id": "401884700",
-          "start": "2026-12-18T19:30:00.000Z",
+          "id": "401938809",
+          "start": "2026-12-19T02:00:00.000Z",
           "state": "pre"
         }
       ]
@@ -559,55 +593,135 @@
         {
           "id": "401938068",
           "start": "2026-12-17T18:00:00.000Z",
-          "state": "pre"
+          "state": "post"
         },
         {
           "id": "401938073",
           "start": "2026-12-17T18:00:00.000Z",
-          "state": "pre"
+          "state": "post"
         },
         {
           "id": "401938070",
           "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
+          "state": "post"
         },
         {
           "id": "401938083",
           "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
+          "state": "post"
         }
       ]
     },
-    "soccer/usa.1": {
+    "soccer/uefa.europa.conf": {
       "sport": "soccer",
-      "slug": "usa.1",
-      "name": "MLS",
+      "slug": "uefa.europa.conf",
+      "name": "UEFA Conference League",
       "events": [
         {
-          "id": "401938809",
-          "start": "2026-12-19T02:00:00.000Z",
-          "state": "pre"
-        }
-      ]
-    },
-    "soccer/eng.league_cup": {
-      "sport": "soccer",
-      "slug": "eng.league_cup",
-      "name": "English Carabao Cup",
-      "events": [
-        {
-          "id": "401932163",
-          "start": "2026-12-16T19:30:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401932187",
-          "start": "2026-12-16T20:00:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401932186",
+          "id": "401915731",
           "start": "2026-12-17T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401915627",
+          "start": "2026-12-17T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401915626",
+          "start": "2026-12-17T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401915623",
+          "start": "2026-12-17T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401915614",
+          "start": "2026-12-17T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401915615",
+          "start": "2026-12-17T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401915625",
+          "start": "2026-12-17T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401915730",
+          "start": "2026-12-17T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401915729",
+          "start": "2026-12-17T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401915624",
+          "start": "2026-12-17T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401915619",
+          "start": "2026-12-17T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401915621",
+          "start": "2026-12-17T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401915618",
+          "start": "2026-12-17T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401915620",
+          "start": "2026-12-17T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401915617",
+          "start": "2026-12-17T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401915616",
+          "start": "2026-12-17T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401915622",
+          "start": "2026-12-17T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401915613",
+          "start": "2026-12-17T20:00:00.000Z",
+          "state": "post"
+        }
+      ]
+    },
+    "soccer/ita.1": {
+      "sport": "soccer",
+      "slug": "ita.1",
+      "name": "Italian Serie A",
+      "events": [
+        {
+          "id": "401875016",
+          "start": "2026-12-18T17:30:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401874996",
+          "start": "2026-12-18T19:45:00.000Z",
           "state": "pre"
         }
       ]
@@ -664,129 +778,15 @@
         }
       ]
     },
-    "soccer/uefa.europa.conf": {
+    "soccer/ita.coppa_italia": {
       "sport": "soccer",
-      "slug": "uefa.europa.conf",
-      "name": "UEFA Conference League",
+      "slug": "ita.coppa_italia",
+      "name": "Coppa Italia",
       "events": [
         {
-          "id": "401915731",
-          "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401915627",
-          "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401915626",
-          "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401915623",
-          "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401915614",
-          "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401915615",
-          "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401915625",
-          "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401915730",
-          "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401915729",
-          "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401915624",
-          "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401915619",
-          "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401915621",
-          "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401915618",
-          "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401915620",
-          "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401915617",
-          "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401915616",
-          "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401915622",
-          "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401915613",
-          "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
-        }
-      ]
-    },
-    "soccer/ita.1": {
-      "sport": "soccer",
-      "slug": "ita.1",
-      "name": "Italian Serie A",
-      "events": [
-        {
-          "id": "401875016",
-          "start": "2026-12-18T17:30:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401874996",
-          "start": "2026-12-18T19:45:00.000Z",
-          "state": "pre"
-        }
-      ]
-    },
-    "soccer/eng.2": {
-      "sport": "soccer",
-      "slug": "eng.2",
-      "name": "English League Championship",
-      "events": [
-        {
-          "id": "401880078",
-          "start": "2026-12-18T20:00:00.000Z",
-          "state": "pre"
+          "id": "401912251",
+          "start": "2026-12-16T20:00:00.000Z",
+          "state": "post"
         }
       ]
     },
@@ -854,6 +854,18 @@
         }
       ]
     },
+    "soccer/eng.2": {
+      "sport": "soccer",
+      "slug": "eng.2",
+      "name": "English League Championship",
+      "events": [
+        {
+          "id": "401880078",
+          "start": "2026-12-18T20:00:00.000Z",
+          "state": "pre"
+        }
+      ]
+    },
     "soccer/ksa.1": {
       "sport": "soccer",
       "slug": "ksa.1",
@@ -877,12 +889,12 @@
         {
           "id": "401900848",
           "start": "2026-12-17T14:45:00.000Z",
-          "state": "pre"
+          "state": "post"
         },
         {
           "id": "401900850",
           "start": "2026-12-17T16:00:00.000Z",
-          "state": "pre"
+          "state": "post"
         },
         {
           "id": "401900849",
@@ -958,18 +970,6 @@
         }
       ]
     },
-    "soccer/ita.coppa_italia": {
-      "sport": "soccer",
-      "slug": "ita.coppa_italia",
-      "name": "Coppa Italia",
-      "events": [
-        {
-          "id": "401912251",
-          "start": "2026-12-16T20:00:00.000Z",
-          "state": "post"
-        }
-      ]
-    },
     "soccer/esp.w.1": {
       "sport": "soccer",
       "slug": "esp.w.1",
@@ -982,19 +982,41 @@
         }
       ]
     },
-    "soccer/esp.copa_de_la_reina": {
+    "soccer/ned.cup": {
       "sport": "soccer",
-      "slug": "esp.copa_de_la_reina",
-      "name": "Spanish Copa de la Reina",
+      "slug": "ned.cup",
+      "name": "Dutch KNVB Beker",
       "events": [
         {
-          "id": "401936728",
-          "start": "2026-12-18T19:00:00.000Z",
-          "state": "pre"
+          "id": "401932626",
+          "start": "2026-12-16T17:45:00.000Z",
+          "state": "post"
         },
         {
-          "id": "401936917",
-          "start": "2026-12-18T19:30:00.000Z",
+          "id": "401932556",
+          "start": "2026-12-16T19:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401932557",
+          "start": "2026-12-16T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401932627",
+          "start": "2026-12-17T17:45:00.000Z",
+          "state": "post"
+        }
+      ]
+    },
+    "soccer/fra.w.1": {
+      "sport": "soccer",
+      "slug": "fra.w.1",
+      "name": "French Première Ligue",
+      "events": [
+        {
+          "id": "401885595",
+          "start": "2026-12-18T20:00:00.000Z",
           "state": "pre"
         }
       ]
@@ -1012,35 +1034,6 @@
         {
           "id": "401892121",
           "start": "2026-12-19T04:00:00.000Z",
-          "state": "pre"
-        }
-      ]
-    },
-    "soccer/fra.w.1": {
-      "sport": "soccer",
-      "slug": "fra.w.1",
-      "name": "French Première Ligue",
-      "events": [
-        {
-          "id": "401885595",
-          "start": "2026-12-18T20:00:00.000Z",
-          "state": "pre"
-        }
-      ]
-    },
-    "soccer/tur.1": {
-      "sport": "soccer",
-      "slug": "tur.1",
-      "name": "Turkish Super Lig",
-      "events": [
-        {
-          "id": "401888363",
-          "start": "2026-12-18T17:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401888219",
-          "start": "2026-12-18T17:00:00.000Z",
           "state": "pre"
         }
       ]
@@ -1068,38 +1061,45 @@
         {
           "id": "401931828",
           "start": "2026-12-17T19:00:00.000Z",
-          "state": "pre"
+          "state": "post"
         },
         {
           "id": "401931837",
           "start": "2026-12-17T20:45:00.000Z",
+          "state": "in"
+        }
+      ]
+    },
+    "soccer/tur.1": {
+      "sport": "soccer",
+      "slug": "tur.1",
+      "name": "Turkish Super Lig",
+      "events": [
+        {
+          "id": "401888363",
+          "start": "2026-12-18T17:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401888219",
+          "start": "2026-12-18T17:00:00.000Z",
           "state": "pre"
         }
       ]
     },
-    "soccer/ned.cup": {
+    "soccer/esp.copa_de_la_reina": {
       "sport": "soccer",
-      "slug": "ned.cup",
-      "name": "Dutch KNVB Beker",
+      "slug": "esp.copa_de_la_reina",
+      "name": "Spanish Copa de la Reina",
       "events": [
         {
-          "id": "401932626",
-          "start": "2026-12-16T17:45:00.000Z",
-          "state": "post"
+          "id": "401936728",
+          "start": "2026-12-18T19:00:00.000Z",
+          "state": "pre"
         },
         {
-          "id": "401932556",
-          "start": "2026-12-16T19:00:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401932557",
-          "start": "2026-12-16T20:00:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401932627",
-          "start": "2026-12-17T17:45:00.000Z",
+          "id": "401936917",
+          "start": "2026-12-18T19:30:00.000Z",
           "state": "pre"
         }
       ]
@@ -1113,23 +1113,6 @@
           "id": "401931554",
           "start": "2026-12-16T16:00:00.000Z",
           "state": "post"
-        }
-      ]
-    },
-    "soccer/ger.2": {
-      "sport": "soccer",
-      "slug": "ger.2",
-      "name": "German 2. Bundesliga",
-      "events": [
-        {
-          "id": "401885015",
-          "start": "2026-12-18T17:30:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401885012",
-          "start": "2026-12-18T17:30:00.000Z",
-          "state": "pre"
         }
       ]
     },
@@ -1157,29 +1140,19 @@
         }
       ]
     },
-    "soccer/club.friendly": {
+    "soccer/ger.2": {
       "sport": "soccer",
-      "slug": "club.friendly",
-      "name": "Club Friendly",
+      "slug": "ger.2",
+      "name": "German 2. Bundesliga",
       "events": [
         {
-          "id": "401942558",
-          "start": "2026-12-16T22:00:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401945252",
-          "start": "2026-12-18T16:00:00.000Z",
+          "id": "401885015",
+          "start": "2026-12-18T17:30:00.000Z",
           "state": "pre"
         },
         {
-          "id": "401939268",
-          "start": "2026-12-18T20:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401942561",
-          "start": "2026-12-18T20:00:00.000Z",
+          "id": "401885012",
+          "start": "2026-12-18T17:30:00.000Z",
           "state": "pre"
         }
       ]
@@ -1196,6 +1169,43 @@
         }
       ]
     },
+    "soccer/club.friendly": {
+      "sport": "soccer",
+      "slug": "club.friendly",
+      "name": "Club Friendly",
+      "events": [
+        {
+          "id": "401942558",
+          "start": "2026-12-16T22:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401939315",
+          "start": "2026-12-18T12:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401945252",
+          "start": "2026-12-18T16:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401939268",
+          "start": "2026-12-18T18:30:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401945359",
+          "start": "2026-12-18T19:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401942561",
+          "start": "2026-12-18T20:00:00.000Z",
+          "state": "pre"
+        }
+      ]
+    },
     "soccer/eng.4": {
       "sport": "soccer",
       "slug": "eng.4",
@@ -1204,7 +1214,7 @@
         {
           "id": "401881214",
           "start": "2026-12-17T20:00:00.000Z",
-          "state": "pre"
+          "state": "post"
         }
       ]
     },
@@ -1216,18 +1226,6 @@
         {
           "id": "401880057",
           "start": "2026-12-18T19:45:00.000Z",
-          "state": "pre"
-        }
-      ]
-    },
-    "soccer/sco.2": {
-      "sport": "soccer",
-      "slug": "sco.2",
-      "name": "Scottish Championship",
-      "events": [
-        {
-          "id": "401878503",
-          "start": "2026-12-18T19:30:00.000Z",
           "state": "pre"
         }
       ]
@@ -1291,6 +1289,18 @@
         }
       ]
     },
+    "soccer/sco.2": {
+      "sport": "soccer",
+      "slug": "sco.2",
+      "name": "Scottish Championship",
+      "events": [
+        {
+          "id": "401878503",
+          "start": "2026-12-18T19:30:00.000Z",
+          "state": "pre"
+        }
+      ]
+    },
     "soccer/nor.1.promotion.relegation": {
       "sport": "soccer",
       "slug": "nor.1.promotion.relegation",
@@ -1299,7 +1309,7 @@
         {
           "id": "401933619",
           "start": "2026-12-17T17:00:00.000Z",
-          "state": "pre"
+          "state": "post"
         }
       ]
     },
@@ -1323,6 +1333,42 @@
         {
           "id": "401941991",
           "start": "2026-12-16T23:00:00.000Z",
+          "state": "post"
+        }
+      ]
+    },
+    "soccer/crc.1": {
+      "sport": "soccer",
+      "slug": "crc.1",
+      "name": "Costa Rican Primera Division",
+      "events": [
+        {
+          "id": "401915250",
+          "start": "2026-12-17T02:00:00.000Z",
+          "state": "post"
+        }
+      ]
+    },
+    "soccer/gua.1": {
+      "sport": "soccer",
+      "slug": "gua.1",
+      "name": "Guatemalan Liga Nacional",
+      "events": [
+        {
+          "id": "401942454",
+          "start": "2026-12-17T21:00:00.000Z",
+          "state": "in"
+        }
+      ]
+    },
+    "soccer/hon.1": {
+      "sport": "soccer",
+      "slug": "hon.1",
+      "name": "Honduran Liga Nacional",
+      "events": [
+        {
+          "id": "401942479",
+          "start": "2026-12-17T02:00:00.000Z",
           "state": "post"
         }
       ]
@@ -1354,42 +1400,6 @@
         }
       ]
     },
-    "soccer/gua.1": {
-      "sport": "soccer",
-      "slug": "gua.1",
-      "name": "Guatemalan Liga Nacional",
-      "events": [
-        {
-          "id": "401942454",
-          "start": "2026-12-17T21:00:00.000Z",
-          "state": "pre"
-        }
-      ]
-    },
-    "soccer/hon.1": {
-      "sport": "soccer",
-      "slug": "hon.1",
-      "name": "Honduran Liga Nacional",
-      "events": [
-        {
-          "id": "401942479",
-          "start": "2026-12-17T02:00:00.000Z",
-          "state": "post"
-        }
-      ]
-    },
-    "soccer/crc.1": {
-      "sport": "soccer",
-      "slug": "crc.1",
-      "name": "Costa Rican Primera Division",
-      "events": [
-        {
-          "id": "401915250",
-          "start": "2026-12-17T02:00:00.000Z",
-          "state": "post"
-        }
-      ]
-    },
     "soccer/ind.1": {
       "sport": "soccer",
       "slug": "ind.1",
@@ -1413,17 +1423,22 @@
         {
           "id": "401925384",
           "start": "2026-12-17T14:00:00.000Z",
-          "state": "pre"
+          "state": "post"
         }
       ]
     },
-    "soccer/caf.confed": {
+    "soccer/caf.champions": {
       "sport": "soccer",
-      "slug": "caf.confed",
-      "name": "CAF Confederation Cup",
+      "slug": "caf.champions",
+      "name": "CAF Champions League",
       "events": [
         {
-          "id": "401932111",
+          "id": "401932134",
+          "start": "2026-12-18T16:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401932154",
           "start": "2026-12-18T19:00:00.000Z",
           "state": "pre"
         }
@@ -1446,6 +1461,18 @@
         }
       ]
     },
+    "soccer/caf.confed": {
+      "sport": "soccer",
+      "slug": "caf.confed",
+      "name": "CAF Confederation Cup",
+      "events": [
+        {
+          "id": "401932111",
+          "start": "2026-12-18T19:00:00.000Z",
+          "state": "pre"
+        }
+      ]
+    },
     "soccer/copasulsudeste": {
       "sport": "soccer",
       "slug": "copasulsudeste",
@@ -1455,23 +1482,11 @@
           "id": "401944697",
           "start": "2026-12-16T23:00:00.000Z",
           "state": "pre"
-        }
-      ]
-    },
-    "soccer/caf.champions": {
-      "sport": "soccer",
-      "slug": "caf.champions",
-      "name": "CAF Champions League",
-      "events": [
-        {
-          "id": "401932134",
-          "start": "2026-12-18T16:00:00.000Z",
-          "state": "pre"
         },
         {
-          "id": "401932154",
-          "start": "2026-12-18T19:00:00.000Z",
-          "state": "pre"
+          "id": "401945287",
+          "start": "2026-12-17T21:00:00.000Z",
+          "state": "post"
         }
       ]
     },
@@ -1483,7 +1498,7 @@
         {
           "id": "504-2026",
           "start": "2026-12-13T05:00:00.000Z",
-          "state": "in"
+          "state": "pre"
         }
       ]
     },
@@ -1555,18 +1570,6 @@
         }
       ]
     },
-    "soccer/mex.w.1": {
-      "sport": "soccer",
-      "slug": "mex.w.1",
-      "name": "Mexican Liga BBVA MX Femenil",
-      "events": [
-        {
-          "id": "401944637",
-          "start": "2026-12-19T02:00:00.000Z",
-          "state": "pre"
-        }
-      ]
-    },
     "hockey/pwhl": {
       "sport": "hockey",
       "slug": "pwhl",
@@ -1585,6 +1588,18 @@
         {
           "id": "401935450",
           "start": "2026-12-18T00:00:00.000Z",
+          "state": "pre"
+        }
+      ]
+    },
+    "soccer/mex.w.1": {
+      "sport": "soccer",
+      "slug": "mex.w.1",
+      "name": "Mexican Liga BBVA MX Femenil",
+      "events": [
+        {
+          "id": "401944637",
+          "start": "2026-12-19T02:00:00.000Z",
           "state": "pre"
         }
       ]
