@@ -1,65 +1,11 @@
 {
-  "generatedAt": "2026-12-24T14:08:02.553Z",
+  "generatedAt": "2026-12-24T23:05:05.698Z",
   "window": [
     "2026-12-23",
     "2026-12-24",
     "2026-12-25"
   ],
   "leagues": {
-    "basketball/mens-college-basketball": {
-      "sport": "basketball",
-      "slug": "mens-college-basketball",
-      "name": "NCAA Men's Basketball",
-      "events": [
-        {
-          "id": "401920578",
-          "start": "2026-12-23T20:00:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401920577",
-          "start": "2026-12-24T01:00:00.000Z",
-          "state": "post"
-        }
-      ]
-    },
-    "football/college-football": {
-      "sport": "football",
-      "slug": "college-football",
-      "name": "NCAA - Football",
-      "events": [
-        {
-          "id": "401874412",
-          "start": "2026-12-23T19:00:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401874413",
-          "start": "2026-12-23T22:30:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401915245",
-          "start": "2026-12-24T00:30:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401874414",
-          "start": "2026-12-24T02:00:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401874415",
-          "start": "2026-12-24T19:30:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401874416",
-          "start": "2026-12-25T00:00:00.000Z",
-          "state": "pre"
-        }
-      ]
-    },
     "football/nfl": {
       "sport": "football",
       "slug": "nfl",
@@ -84,6 +30,23 @@
           "id": "401873143",
           "start": "2026-12-26T01:15:00.000Z",
           "state": "pre"
+        }
+      ]
+    },
+    "basketball/mens-college-basketball": {
+      "sport": "basketball",
+      "slug": "mens-college-basketball",
+      "name": "NCAA Men's Basketball",
+      "events": [
+        {
+          "id": "401920578",
+          "start": "2026-12-23T20:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401920577",
+          "start": "2026-12-24T01:00:00.000Z",
+          "state": "post"
         }
       ]
     },
@@ -190,6 +153,43 @@
         {
           "id": "401909101",
           "start": "2026-12-26T03:30:00.000Z",
+          "state": "pre"
+        }
+      ]
+    },
+    "football/college-football": {
+      "sport": "football",
+      "slug": "college-football",
+      "name": "NCAA - Football",
+      "events": [
+        {
+          "id": "401874412",
+          "start": "2026-12-23T19:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401874413",
+          "start": "2026-12-23T22:30:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401915245",
+          "start": "2026-12-24T00:30:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401874414",
+          "start": "2026-12-24T02:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401874415",
+          "start": "2026-12-24T19:30:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401874416",
+          "start": "2026-12-25T00:00:00.000Z",
           "state": "pre"
         }
       ]
@@ -343,6 +343,18 @@
         }
       ]
     },
+    "golf/wtgl": {
+      "sport": "golf",
+      "slug": "wtgl",
+      "name": "WTGL",
+      "events": [
+        {
+          "id": "401949445",
+          "start": "2026-12-24T00:00:00.000Z",
+          "state": "pre"
+        }
+      ]
+    },
     "hockey/pwhl": {
       "sport": "hockey",
       "slug": "pwhl",
@@ -357,18 +369,6 @@
           "id": "401935448",
           "start": "2026-12-24T03:00:00.000Z",
           "state": "post"
-        }
-      ]
-    },
-    "golf/wtgl": {
-      "sport": "golf",
-      "slug": "wtgl",
-      "name": "WTGL",
-      "events": [
-        {
-          "id": "401949445",
-          "start": "2026-12-24T00:00:00.000Z",
-          "state": "pre"
         }
       ]
     }
