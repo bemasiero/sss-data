@@ -1,38 +1,11 @@
 {
-  "generatedAt": "2026-12-24T06:23:39.923Z",
+  "generatedAt": "2026-12-24T14:08:02.553Z",
   "window": [
     "2026-12-23",
     "2026-12-24",
     "2026-12-25"
   ],
   "leagues": {
-    "football/nfl": {
-      "sport": "football",
-      "slug": "nfl",
-      "name": "National Football League",
-      "events": [
-        {
-          "id": "401873140",
-          "start": "2026-12-25T01:15:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401873141",
-          "start": "2026-12-25T18:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401873142",
-          "start": "2026-12-25T21:30:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401873143",
-          "start": "2026-12-26T01:15:00.000Z",
-          "state": "pre"
-        }
-      ]
-    },
     "basketball/mens-college-basketball": {
       "sport": "basketball",
       "slug": "mens-college-basketball",
@@ -83,6 +56,33 @@
         {
           "id": "401874416",
           "start": "2026-12-25T00:00:00.000Z",
+          "state": "pre"
+        }
+      ]
+    },
+    "football/nfl": {
+      "sport": "football",
+      "slug": "nfl",
+      "name": "National Football League",
+      "events": [
+        {
+          "id": "401873140",
+          "start": "2026-12-25T01:15:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401873141",
+          "start": "2026-12-25T18:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401873142",
+          "start": "2026-12-25T21:30:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401873143",
+          "start": "2026-12-26T01:15:00.000Z",
           "state": "pre"
         }
       ]
@@ -219,7 +219,7 @@
         {
           "id": "401875347",
           "start": "2026-12-24T08:00:00.000Z",
-          "state": "pre"
+          "state": "post"
         },
         {
           "id": "401875333",
@@ -319,18 +319,6 @@
         }
       ]
     },
-    "soccer/rsa.1": {
-      "sport": "soccer",
-      "slug": "rsa.1",
-      "name": "South African Premiership",
-      "events": [
-        {
-          "id": "401901977",
-          "start": "2026-12-23T17:30:00.000Z",
-          "state": "post"
-        }
-      ]
-    },
     "soccer/crc.1": {
       "sport": "soccer",
       "slug": "crc.1",
@@ -339,6 +327,18 @@
         {
           "id": "401915250",
           "start": "2026-12-24T02:00:00.000Z",
+          "state": "post"
+        }
+      ]
+    },
+    "soccer/rsa.1": {
+      "sport": "soccer",
+      "slug": "rsa.1",
+      "name": "South African Premiership",
+      "events": [
+        {
+          "id": "401901977",
+          "start": "2026-12-23T17:30:00.000Z",
           "state": "post"
         }
       ]
@@ -369,11 +369,6 @@
           "id": "401949445",
           "start": "2026-12-24T00:00:00.000Z",
           "state": "pre"
-        },
-        {
-          "id": "401949464",
-          "start": "2026-12-24T02:00:00.000Z",
-          "state": "post"
         }
       ]
     }
