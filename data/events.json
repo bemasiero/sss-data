@@ -1,11 +1,60 @@
 {
-  "generatedAt": "2026-12-31T06:50:56.239Z",
+  "generatedAt": "2026-12-31T19:58:54.319Z",
   "window": [
     "2026-12-30",
     "2026-12-31",
     "2027-01-01"
   ],
   "leagues": {
+    "football/nfl": {
+      "sport": "football",
+      "slug": "nfl",
+      "name": "National Football League",
+      "events": [
+        {
+          "id": "401873156",
+          "start": "2027-01-01T01:15:00.000Z",
+          "state": "pre"
+        }
+      ]
+    },
+    "basketball/mens-college-basketball": {
+      "sport": "basketball",
+      "slug": "mens-college-basketball",
+      "name": "NCAA Men's Basketball",
+      "events": [
+        {
+          "id": "401926066",
+          "start": "2026-12-30T19:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401920581",
+          "start": "2026-12-30T23:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401921892",
+          "start": "2026-12-30T23:00:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401918098",
+          "start": "2026-12-31T00:30:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401920583",
+          "start": "2027-01-01T00:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401929294",
+          "start": "2027-01-01T21:00:00.000Z",
+          "state": "pre"
+        }
+      ]
+    },
     "basketball/nba": {
       "sport": "basketball",
       "slug": "nba",
@@ -44,7 +93,7 @@
         {
           "id": "401910226",
           "start": "2026-12-31T18:00:00.000Z",
-          "state": "pre"
+          "state": "in"
         },
         {
           "id": "401910227",
@@ -118,55 +167,6 @@
         }
       ]
     },
-    "football/nfl": {
-      "sport": "football",
-      "slug": "nfl",
-      "name": "National Football League",
-      "events": [
-        {
-          "id": "401873156",
-          "start": "2027-01-01T01:15:00.000Z",
-          "state": "pre"
-        }
-      ]
-    },
-    "basketball/mens-college-basketball": {
-      "sport": "basketball",
-      "slug": "mens-college-basketball",
-      "name": "NCAA Men's Basketball",
-      "events": [
-        {
-          "id": "401926066",
-          "start": "2026-12-30T19:00:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401920581",
-          "start": "2026-12-30T23:00:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401921892",
-          "start": "2026-12-30T23:00:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401918098",
-          "start": "2026-12-31T00:30:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401920583",
-          "start": "2027-01-01T00:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401929294",
-          "start": "2027-01-01T21:00:00.000Z",
-          "state": "pre"
-        }
-      ]
-    },
     "basketball/nba-development": {
       "sport": "basketball",
       "slug": "nba-development",
@@ -200,17 +200,17 @@
         {
           "id": "401914748",
           "start": "2026-12-31T18:00:00.000Z",
-          "state": "pre"
+          "state": "in"
         },
         {
           "id": "401914747",
           "start": "2026-12-31T18:00:00.000Z",
-          "state": "pre"
+          "state": "in"
         },
         {
           "id": "401914749",
           "start": "2026-12-31T19:00:00.000Z",
-          "state": "pre"
+          "state": "in"
         },
         {
           "id": "401914750",
@@ -262,12 +262,12 @@
         {
           "id": "401874429",
           "start": "2026-12-31T17:00:00.000Z",
-          "state": "pre"
+          "state": "in"
         },
         {
           "id": "401874396",
           "start": "2026-12-31T19:00:00.000Z",
-          "state": "pre"
+          "state": "in"
         },
         {
           "id": "401874430",
@@ -292,6 +292,33 @@
         {
           "id": "401874321",
           "start": "2027-01-02T01:00:00.000Z",
+          "state": "pre"
+        }
+      ]
+    },
+    "basketball/nbl": {
+      "sport": "basketball",
+      "slug": "nbl",
+      "name": "National Basketball League",
+      "events": [
+        {
+          "id": "401875335",
+          "start": "2026-12-30T08:30:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401875336",
+          "start": "2026-12-31T06:30:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401875344",
+          "start": "2026-12-31T08:30:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401875371",
+          "start": "2027-01-01T08:30:00.000Z",
           "state": "pre"
         }
       ]
@@ -329,17 +356,17 @@
         {
           "id": "401918044",
           "start": "2026-12-31T17:00:00.000Z",
-          "state": "pre"
+          "state": "post"
         },
         {
           "id": "401912828",
           "start": "2026-12-31T19:00:00.000Z",
-          "state": "pre"
+          "state": "in"
         },
         {
           "id": "401918277",
           "start": "2026-12-31T19:00:00.000Z",
-          "state": "pre"
+          "state": "in"
         },
         {
           "id": "401912827",
@@ -393,33 +420,6 @@
         }
       ]
     },
-    "basketball/nbl": {
-      "sport": "basketball",
-      "slug": "nbl",
-      "name": "National Basketball League",
-      "events": [
-        {
-          "id": "401875335",
-          "start": "2026-12-30T08:30:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401875336",
-          "start": "2026-12-31T06:30:00.000Z",
-          "state": "in"
-        },
-        {
-          "id": "401875344",
-          "start": "2026-12-31T08:30:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401875371",
-          "start": "2027-01-01T08:30:00.000Z",
-          "state": "pre"
-        }
-      ]
-    },
     "hockey/nhl": {
       "sport": "hockey",
       "slug": "nhl",
@@ -453,22 +453,22 @@
         {
           "id": "401893035",
           "start": "2026-12-31T19:00:00.000Z",
-          "state": "pre"
+          "state": "in"
         },
         {
           "id": "401893036",
           "start": "2026-12-31T19:00:00.000Z",
-          "state": "pre"
+          "state": "in"
         },
         {
           "id": "401893037",
           "start": "2026-12-31T19:00:00.000Z",
-          "state": "pre"
+          "state": "in"
         },
         {
           "id": "401893038",
           "start": "2026-12-31T19:00:00.000Z",
-          "state": "pre"
+          "state": "in"
         },
         {
           "id": "401893039",
@@ -800,17 +800,17 @@
         {
           "id": "401900844",
           "start": "2026-12-31T13:10:00.000Z",
-          "state": "pre"
+          "state": "post"
         },
         {
           "id": "401900842",
           "start": "2026-12-31T15:10:00.000Z",
-          "state": "pre"
+          "state": "post"
         },
         {
           "id": "401900843",
           "start": "2026-12-31T17:00:00.000Z",
-          "state": "pre"
+          "state": "post"
         },
         {
           "id": "401900845",
@@ -866,28 +866,6 @@
         }
       ]
     },
-    "soccer/aus.w.1": {
-      "sport": "soccer",
-      "slug": "aus.w.1",
-      "name": "Australian A-League Women",
-      "events": [
-        {
-          "id": "401913211",
-          "start": "2026-12-30T05:50:00.000Z",
-          "state": "post"
-        },
-        {
-          "id": "401913210",
-          "start": "2026-12-31T05:15:00.000Z",
-          "state": "in"
-        },
-        {
-          "id": "401913209",
-          "start": "2027-01-01T06:00:00.000Z",
-          "state": "pre"
-        }
-      ]
-    },
     "soccer/por.taca.portugal": {
       "sport": "soccer",
       "slug": "por.taca.portugal",
@@ -896,7 +874,7 @@
         {
           "id": "401931826",
           "start": "2026-12-31T11:00:00.000Z",
-          "state": "pre"
+          "state": "post"
         }
       ]
     },
@@ -913,7 +891,7 @@
         {
           "id": "401892110",
           "start": "2026-12-31T08:00:00.000Z",
-          "state": "pre"
+          "state": "post"
         },
         {
           "id": "401892109",
@@ -928,6 +906,28 @@
         {
           "id": "401892107",
           "start": "2027-01-02T04:00:00.000Z",
+          "state": "pre"
+        }
+      ]
+    },
+    "soccer/aus.w.1": {
+      "sport": "soccer",
+      "slug": "aus.w.1",
+      "name": "Australian A-League Women",
+      "events": [
+        {
+          "id": "401913211",
+          "start": "2026-12-30T05:50:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401913210",
+          "start": "2026-12-31T05:15:00.000Z",
+          "state": "post"
+        },
+        {
+          "id": "401913209",
+          "start": "2027-01-01T06:00:00.000Z",
           "state": "pre"
         }
       ]
@@ -1035,7 +1035,7 @@
         {
           "id": "401942559",
           "start": "2026-12-31T15:00:00.000Z",
-          "state": "pre"
+          "state": "post"
         },
         {
           "id": "401956652",
@@ -1045,59 +1045,7 @@
         {
           "id": "401942535",
           "start": "2026-12-31T15:00:00.000Z",
-          "state": "pre"
-        }
-      ]
-    },
-    "soccer/eng.3": {
-      "sport": "soccer",
-      "slug": "eng.3",
-      "name": "English League One",
-      "events": [
-        {
-          "id": "401880025",
-          "start": "2027-01-01T15:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401880024",
-          "start": "2027-01-01T15:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401880023",
-          "start": "2027-01-01T15:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401880022",
-          "start": "2027-01-01T15:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401880020",
-          "start": "2027-01-01T15:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401880018",
-          "start": "2027-01-01T15:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401880017",
-          "start": "2027-01-01T15:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401880015",
-          "start": "2027-01-01T15:00:00.000Z",
-          "state": "pre"
-        },
-        {
-          "id": "401880014",
-          "start": "2027-01-01T15:00:00.000Z",
-          "state": "pre"
+          "state": "post"
         }
       ]
     },
@@ -1158,6 +1106,58 @@
         }
       ]
     },
+    "soccer/eng.3": {
+      "sport": "soccer",
+      "slug": "eng.3",
+      "name": "English League One",
+      "events": [
+        {
+          "id": "401880025",
+          "start": "2027-01-01T15:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401880024",
+          "start": "2027-01-01T15:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401880023",
+          "start": "2027-01-01T15:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401880022",
+          "start": "2027-01-01T15:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401880020",
+          "start": "2027-01-01T15:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401880018",
+          "start": "2027-01-01T15:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401880017",
+          "start": "2027-01-01T15:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401880015",
+          "start": "2027-01-01T15:00:00.000Z",
+          "state": "pre"
+        },
+        {
+          "id": "401880014",
+          "start": "2027-01-01T15:00:00.000Z",
+          "state": "pre"
+        }
+      ]
+    },
     "soccer/crc.1": {
       "sport": "soccer",
       "slug": "crc.1",
@@ -1167,6 +1167,18 @@
           "id": "401955589",
           "start": "2026-12-31T02:00:00.000Z",
           "state": "post"
+        }
+      ]
+    },
+    "tennis/wta": {
+      "sport": "tennis",
+      "slug": "wta",
+      "name": "WTA",
+      "events": [
+        {
+          "id": "970-2027",
+          "start": "2026-12-31T05:00:00.000Z",
+          "state": "pre"
         }
       ]
     },
@@ -1182,18 +1194,6 @@
         }
       ]
     },
-    "lacrosse/nll": {
-      "sport": "lacrosse",
-      "slug": "nll",
-      "name": "National Lacrosse League",
-      "events": [
-        {
-          "id": "401931369",
-          "start": "2027-01-02T02:00:00.000Z",
-          "state": "pre"
-        }
-      ]
-    },
     "rugby/267979": {
       "sport": "rugby",
       "slug": "267979",
@@ -1202,6 +1202,18 @@
         {
           "id": "604654",
           "start": "2027-01-01T19:45:00.000Z",
+          "state": "pre"
+        }
+      ]
+    },
+    "lacrosse/nll": {
+      "sport": "lacrosse",
+      "slug": "nll",
+      "name": "National Lacrosse League",
+      "events": [
+        {
+          "id": "401931369",
+          "start": "2027-01-02T02:00:00.000Z",
           "state": "pre"
         }
       ]
